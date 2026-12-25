@@ -125,4 +125,4 @@ The reasoning for every rule is in `docs/SIH26038_design.html`. `CONTEXT.md` is 
 
 ## License
 
-MIT, see `LICENSE`.
+MIT + NO CLAUDE License (MITNC-1.0), a source-available license; see `LICENSE`. Datasets keep their own terms, listed in `data/PROVENANCE.md`.
